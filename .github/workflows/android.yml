@@ -48,9 +48,9 @@ jobs:
       - name: Generate app icons
         run: npx --yes @capacitor/assets generate --android --assetPath assets
 
-      - name: Lock to landscape
+      - name: Lock to portrait
         run: |
-          sed -i 's/android:configChanges=/android:screenOrientation="landscape" android:configChanges=/' android/app/src/main/AndroidManifest.xml
+          sed -i 's/android:configChanges=/android:screenOrientation="portrait" android:configChanges=/' android/app/src/main/AndroidManifest.xml
           grep -n screenOrientation android/app/src/main/AndroidManifest.xml
 
       - name: Sync web files

@@ -1,0 +1,9 @@
+{
+  "appId": "com.bigminecraft.bigdino",
+  "appName": "BIGDINO",
+  "webDir": "www",
+  "backgroundColor": "#ff8c42",
+  "android": {
+    "allowMixedContent": false
+  }
+}
